@@ -14,13 +14,23 @@
                 </a>
             </h1>
             <nav>
-                <a href="/" {% if output_file == 'index.html' %}class="highlighted"{% endif %}>
-                    Posts
-                </a> |
-                <a href="/about" {% if output_file == 'about.html' %}class="highlighted"{% endif %}>
-                    About
-                </a> |
-                <a href="/biemond_jonathan_resume.pdf">Resume</a>
+                <div class="header-links">
+                    <ul>
+                        <li>
+                            <a href="/" {% if output_file == 'index.html' %}class="highlighted"{% endif %}>
+                                Posts
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/about" {% if output_file == 'about.html' %}class="highlighted"{% endif %}>
+                                About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/biemond_jonathan_resume.pdf">Resume</a>
+                        </li>
+                    </ul>
+                </div>
             </nav>
         </header>
         <div class="container vertical-spacing no-top main-content">
