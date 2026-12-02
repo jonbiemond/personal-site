@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light dark;
   --color-light-primary: #111;
   --color-light-secondary: #333;
   --color-light-background: #fff;
@@ -15,13 +16,13 @@
   --color-dark-code-background: hsl(211 calc(100% - 10%) 63% / 0.075);
   --color-dark-filtering: 100%;
 
-  --primary: var(--color-light-primary);
-  --secondary: var(--color-light-secondary);
-  --tertiary: var(--color-light-tertiary);
-  --background: var(--color-light-background);
-  --image-filtering: var(--color-light-filtering);
-  --code-color: var(--color-light-code);
-  --code-background: var(--color-light-code-background);
+  --primary: light-dark(var(--color-light-primary), var(--color-dark-primary));
+  --secondary: light-dark(var(--color-light-secondary), var(--color-dark-secondary));
+  --tertiary: light-dark(var(--color-light-tertiary), var(--color-dark-tertiary));
+  --background: light-dark(var(--color-light-background), var(--color-dark-background));
+  --image-filtering: light-dark(var(--color-light-filtering), var(--color-dark-filtering));
+  --code-color: light-dark(var(--color-light-code), var(--color-dark-code));
+  --code-background: light-dark(var(--color-light-code-background), var(--color-dark-code-background));
   --base-font: system-ui, helvetica, ubuntu, roboto, "segoe ui", sans-serif;
   --fancy-font: Avenir, Montserrat, Corbel, 'URW Gothic', source-sans-pro, sans-serif;
   --code-font: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas,
@@ -204,21 +205,6 @@ footer {
   align-items: center;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --primary: var(--color-dark-primary);
-    --secondary: var(--color-dark-secondary);
-    --tertiary: var(--color-dark-tertiary);
-    --background: var(--color-dark-background);
-    --image-filtering: var(--color-dark-filtering);
-    --code-color: var(--color-dark-code);
-    --code-background: var(--color-dark-code-background);
-  }
-
-  img.companies {
-    filter: invert(100%);
-  }
-}
 
 table {
   width: 100%;
