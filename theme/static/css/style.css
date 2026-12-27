@@ -48,7 +48,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-weight: 500;
+  font-weight: 600;
   font-family: var(--fancy-font);
   color: var(--primary);
 }
@@ -69,6 +69,14 @@ h6 {
 
 .article-body a:hover {
   text-decoration: underline;
+}
+
+.article-body .anchorlink {
+  color: var(--primary);
+}
+
+.article-body .anchorlink:hover {
+  text-decoration: none;
 }
 
 .container {
@@ -95,6 +103,7 @@ header {
 
 header h1 {
   font-size: 1.1rem;
+  font-weight: 500;
   font-family: var(--fancy-font);
   margin: 0 0 0.5em 0;
 }

@@ -22,6 +22,20 @@ CATEGORY_SAVE_AS = "{slug}.html"
 TAG_URL = "tag/{slug}/"
 TAG_SAVE_AS = "tag/{slug}.html"
 
+# Markdown processor
+MARKDOWN = {
+    "extension_configs": {
+        "markdown.extensions.codehilite": {"css_class": "highlight"},
+        "markdown.extensions.extra": {},
+        "markdown.extensions.meta": {},
+        "markdown.extensions.toc": {
+            "anchorlink": True,
+            "anchorlink_class": "anchorlink",
+        },
+    },
+    "output_format": "html5",
+}
+
 # Feed generation is usually not desired when developing
 FEED_ALL_ATOM = None
 CATEGORY_FEED_ATOM = None
