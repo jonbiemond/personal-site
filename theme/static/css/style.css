@@ -99,6 +99,12 @@ header h1 {
   margin: 0 0 0.5em 0;
 }
 
+.nav-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
 .header-links {
   overflow: hidden;
 }
