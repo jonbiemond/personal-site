@@ -6,6 +6,7 @@
   --color-light-tertiary: #4966c9;
   --color-light-code: #111;
   --color-light-code-background: #f4f6ff;
+  --color-light-admonition-background: #f4f6ff;
   --color-light-filtering: 0%;
 
   --color-dark-primary: rgb(255, 255, 255);
@@ -14,6 +15,7 @@
   --color-dark-tertiary: #6c7eba;
   --color-dark-code: hsl(211 calc(100% - 10%) 63% / 0.075);
   --color-dark-code-background: hsl(211 calc(100% - 10%) 63% / 0.075);
+  --color-dark-admonition-background: hsl(211 calc(100% - 10%) 63% / 0.075);
   --color-dark-filtering: 100%;
 
   --primary: light-dark(var(--color-light-primary), var(--color-dark-primary));
@@ -23,6 +25,7 @@
   --image-filtering: light-dark(var(--color-light-filtering), var(--color-dark-filtering));
   --code-color: light-dark(var(--color-light-code), var(--color-dark-code));
   --code-background: light-dark(var(--color-light-code-background), var(--color-dark-code-background));
+  --admonition-background: light-dark(var(--color-light-admonition-background), var(--color-dark-admonition-background));
   --base-font: system-ui, helvetica, ubuntu, roboto, "segoe ui", sans-serif;
   --fancy-font: Avenir, Montserrat, Corbel, 'URW Gothic', source-sans-pro, sans-serif;
   --code-font: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas,
@@ -268,6 +271,20 @@ table {
 
 .underlined {
   text-decoration: underline !important;
+}
+
+/* Admonitions */
+.admonition {
+  display: flow-root;
+  padding: 0 .8rem;
+  margin: 1.5626em 0;
+  background-color: var(--admonition-background);
+  border-radius: .4rem;
+  page-break-inside: avoid;
+}
+
+.admonition-title {
+  font-weight: 600;
 }
 
 /* Code syntax highlighting */

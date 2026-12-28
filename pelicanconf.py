@@ -32,6 +32,9 @@ MARKDOWN = {
             "anchorlink": True,
             "anchorlink_class": "anchorlink",
         },
+        "pymdownx.quotes": {
+            "callouts": True,
+        },
     },
     "output_format": "html5",
 }
