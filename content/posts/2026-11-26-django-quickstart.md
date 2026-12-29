@@ -13,8 +13,9 @@ You must have these installed to begin.
 * [Python installed](https://www.python.org/downloads/).
 * [uv installed](https://docs.astral.sh/uv/getting-started/installation/).
 
-Note: If this is your first Django project, begin with a tutorial instead.
-The [official Django tutorial](https://docs.djangoproject.com/en/dev/intro/tutorial01/) covers everything below and more in detail.
+> [!NOTE]
+> If this is your first Django project, begin with a tutorial instead.
+> The [official Django tutorial](https://docs.djangoproject.com/en/dev/intro/tutorial01/) covers everything below and more in detail.
 
 ## Initialize Python Project
 Starting from an empty directory for your new project, initialize the Python project.
