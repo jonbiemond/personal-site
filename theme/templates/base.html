@@ -8,30 +8,28 @@
     </head>
     <body>
         <header class="container nu">
-            <nav>
-                <div class="nav-bar">
-                    <h1>
-                        <a class="sitename {% if article %}dimmed greyed-out{% endif %}" href="/">
-                            {{ SITENAME }}
-                        </a>
-                    </h1>
-                    <div class="header-links">
-                        <ul>
-                            <li>
-                                <a href="/" {% if output_file == 'index.html' %}class="highlighted"{% endif %}>
-                                    Posts
-                                </a>
-                            </li>
-                            <li>
-                                <a href="/about" {% if output_file == 'about.html' %}class="highlighted"{% endif %}>
-                                    About
-                                </a>
-                            </li>
-                            <li>
-                                <a href="/biemond_jonathan_resume.pdf">Resume</a>
-                            </li>
-                        </ul>
-                    </div>
+            <nav class="nav-bar">
+                <h1>
+                    <a class="sitename {% if article %}dimmed greyed-out{% endif %}" href="/">
+                        {{ SITENAME }}
+                    </a>
+                </h1>
+                <div class="nav-links">
+                    <ul>
+                        <li>
+                            <a href="/" {% if output_file == 'index.html' %}class="highlighted"{% endif %}>
+                                Posts
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/about" {% if output_file == 'about.html' %}class="highlighted"{% endif %}>
+                                About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/biemond_jonathan_resume.pdf">Resume</a>
+                        </li>
+                    </ul>
                 </div>
             </nav>
         </header>
