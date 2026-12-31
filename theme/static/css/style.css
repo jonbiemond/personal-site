@@ -82,6 +82,10 @@ h6 {
   text-decoration: none;
 }
 
+.article-body li {
+  margin: 0 0 0.6em 0;
+}
+
 .container {
   max-width: 640px;
   padding-left: 20px;
