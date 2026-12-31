@@ -33,5 +33,12 @@ posts.
   guidance and a plethora of Django tips.
 * [**Haki Benita**](https://hakibenita.com/). Amazingly in-depth tutorials on Django
   and PostgreSQL. I really like the simple and playful design.
+* [**Hugo van Kemenade**](https://hugovk.dev/blog/). Twenty-one years of blog posts!
+  I've picked up a lot of useful tips from Hugo's various how-to posts. The design is
+  clean and user friendly, I'm sure I'll be borrowing from it. I also like that each
+  post has a unique photo.
+* [**Noumenal**](https://noumenal.es/posts/). Carlton writes long well thought out
+  pieces on the state of development. And the design is beautiful. It is
+  leave-my-RSS-reader good.
 
 Thank you to everyone who takes the time to write and share.
